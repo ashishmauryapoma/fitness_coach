@@ -1,0 +1,22 @@
+# Web server
+Flask>=3.1,<4
+gunicorn>=23.0
+
+# Telegram Bot API (plain HTTPS)
+requests>=2.32,<3
+
+# Google Gemini — official Google Gen AI SDK
+google-genai>=1.0
+
+# Google Sheets (service account)
+gspread>=6.1,<7
+google-auth>=2.35,<3
+
+# Scheduling, charts, config
+APScheduler>=3.10,<4
+matplotlib>=3.9
+python-dotenv>=1.0
+tzdata>=2024.1
+
+# Tests
+pytest>=8.0
